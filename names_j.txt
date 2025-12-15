@@ -1,0 +1,5 @@
+echo "Group Member Names:" > names.txtjoseph
+chen Chao
+Darwin
+Nathaniel
+Guan Xun
